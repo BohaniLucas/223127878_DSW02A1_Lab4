@@ -45,6 +45,20 @@ const remainingImages = (count)=>{
     dispayElement.innerHTML = `Remining images:${ picsToManipulate.length + count} `;
 }
 
+//Maybe if I can get the pictures to their position when they have been reverted all of the to main list
+let revertedImages = 0 ;
+
+const originalPosition = (count)=>{
+
+    if(count === 6){
+        location.reload();
+    }
+
+}
+
+
+
+
 //Ey yah neh
 
 // for(let i = 0 ; i <picsInAnArray.length ; i ++){
@@ -125,7 +139,7 @@ document.addEventListener("click" , (events)=>{
 
         remainingImages(lengthOfImages);
 
-        
+        revertedImages--;
 
     }else if(target.parentElement.id === "favorites"){
 
@@ -146,8 +160,17 @@ document.addEventListener("click" , (events)=>{
 
         actions(action);
 
+        revertedImages++;
+
         picsContainer.appendChild(target);
+
+        originalPosition(revertedImages);
     }
 
 })
+
+
+
+
+
 
