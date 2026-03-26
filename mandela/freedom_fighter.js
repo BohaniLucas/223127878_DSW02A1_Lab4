@@ -46,18 +46,18 @@ const remainingImages = (count)=>{
 }
 
 //Maybe if I can get the pictures to their position when they have been reverted all of the to main list
-let revertedImages = 0 ;
+
+
+//this fuctio  works but it does lot of damage like removing the actions but I understand why I'm reloading the page.
+/*let revertedImages = 6;
 
 const originalPosition = (count)=>{
 
     if(count === 6){
-        location.reload();
+        location.reload(true);
     }
 
-}
-
-
-
+}*/
 
 //Ey yah neh
 
@@ -160,14 +160,23 @@ document.addEventListener("click" , (events)=>{
 
         actions(action);
 
-        revertedImages++;
+       // revertedImages++;
 
         picsContainer.appendChild(target);
 
-        originalPosition(revertedImages);
+        //console.log(revertedImages);
+
+        /*
+        if(revertedImages >= 6){
+
+            originalPosition(revertedImages);
+
+        }*/
+       
     }
 
 })
+
 
 
 
